@@ -1,0 +1,30 @@
+[
+  {
+    "run": "correct",
+    "target": 0.9375,
+    "format": 1.0,
+    "latency_ms": 1574.4,
+    "n": 8
+  },
+  {
+    "run": "attn_only",
+    "target": 0.9375,
+    "format": 1.0,
+    "latency_ms": 961.4,
+    "n": 8
+  },
+  {
+    "run": "wrong_lr",
+    "target": 0.0,
+    "format": 0.0,
+    "latency_ms": 5076.9,
+    "n": 8
+  },
+  {
+    "run": "qlora",
+    "target": 0.8438,
+    "format": 1.0,
+    "latency_ms": 1797.7,
+    "n": 8
+  }
+]
